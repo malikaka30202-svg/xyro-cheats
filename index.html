@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>XYRO — официальный сайт</title>
+<meta name="description" content="XYRO — официальный сайт сообщества.">
+<style>
+:root{color-scheme:dark;--bg:#09090d;--panel:#13131b;--line:#292735;--muted:#9693a4;--purple:#a78bfa;--white:#f7f5fb;--green:#65d6a2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#30214d 0,transparent 42%),var(--bg);color:var(--white);font:15px Inter,system-ui,Segoe UI,sans-serif;min-height:100vh}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 32px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.logo{font-size:25px;font-weight:950;letter-spacing:2px;color:#c4b5fd}.nav{display:flex;gap:18px;align-items:center;color:#c2bfcc;font-size:13px}
+button,.btn{border:1px solid #4b3b6b;background:#211832;color:#eee8ff;padding:11px 16px;border-radius:10px;font-weight:700;cursor:pointer}
+button:hover,.btn:hover{background:#302044}.primary{background:#8b5cf6;border-color:#a78bfa;color:white}.primary:hover{background:#7c3aed}
+.hero{padding:105px 0 90px;text-align:center}.eyebrow{color:#c4b5fd;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}
+h1{font-size:clamp(42px,8vw,76px);letter-spacing:-4px;margin:17px 0 12px}.hero p{color:var(--muted);max-width:620px;margin:0 auto 28px;line-height:1.7}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.section{padding:34px 0 80px}.section h2{font-size:26px;margin:0 0 18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:linear-gradient(145deg,#191724,#101016);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:0 0 9px}.card p{margin:0;color:var(--muted);line-height:1.6;font-size:13px}
+.auth-area{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:800px;margin:28px auto}
+.panel{background:#12121a;border:1px solid var(--line);border-radius:16px;padding:22px}.panel h2,.panel h3{margin:0 0 16px}
+input,select,textarea{width:100%;margin:7px 0 12px;padding:12px 13px;border:1px solid #343141;border-radius:9px;background:#0b0b11;color:white;font:inherit;outline:none}
+input:focus,select:focus{border-color:#9b7bea}label{font-size:12px;color:#c8c3d3}.muted{color:var(--muted)}.small{font-size:12px}.hidden{display:none!important}
+.notice{padding:11px 13px;border-radius:9px;background:#1a1725;border:1px solid #39304b;color:#d9ceff;margin:12px 0;font-size:13px;line-height:1.5}
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.stat{background:#0d0d14;border:1px solid var(--line);border-radius:12px;padding:15px}.stat b{display:block;font-size:22px;margin-top:5px;color:#c4b5fd}
+.admin-user{display:grid;grid-template-columns:1.3fr .8fr .8fr;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid #ffffff12;font-size:13px}
+.admin-user input,.admin-user select{margin:0;padding:9px}.admin-user button{padding:9px}
+footer{border-top:1px solid #ffffff12;padding:25px 0;color:#777384;font-size:12px;text-align:center}
+@media(max-width:700px){.cards,.auth-area{grid-template-columns:1fr}.profile-grid{grid-template-columns:1fr 1fr}.nav{gap:9px}.nav a:first-child{display:none}.hero{padding:78px 0 55px}h1{letter-spacing:-2px}.admin-user{grid-template-columns:1fr 1fr}.admin-user>:first-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="wrap"><a class="logo" href="#">XYRO</a><nav class="nav"><a href="#features">Возможности</a><a href="#account">Аккаунт</a><a href="https://discord.gg/Hm8pRUrSVb" target="_blank" rel="noopener">Discord ↗</a><button id="navAccount" class="primary" onclick="document.querySelector('#account').scrollIntoView({behavior:'smooth'})">Аккаунт</button></nav></header>
+<main>
+<section class="hero wrap"><div class="eyebrow">XYRO COMMUNITY</div><h1>ТВОЯ ИГРА.<br><span style="color:#bda7ff">ТВОИ ПРАВИЛА.</span></h1><p>Добро пожаловать на официальный сайт XYRO. Создай аккаунт, управляй профилем и присоединяйся к нашему сообществу.</p><div class="actions"><a class="btn primary" href="#account">Создать аккаунт</a><a class="btn" href="https://discord.gg/Hm8pRUrSVb" target="_blank" rel="noopener">Наш Discord</a></div></section>
+<section class="section wrap" id="features"><h2>Возможности XYRO</h2><div class="cards"><article class="card"><h3>Личный аккаунт</h3><p>Регистрация, вход и личный кабинет с данными твоего профиля.</p></article><article class="card"><h3>Баланс RUB</h3><p>Просмотр баланса аккаунта. Изменения выполняются только через защищённые серверные функции.</p></article><article class="card"><h3>Роли сообщества</h3><p>Роли пользователя, Media Tester, Moderator, Admin и Dev.</p></article></div></section>
+<section class="section wrap" id="account"><h2 style="text-align:center">Аккаунт XYRO</h2>
+<div id="authArea" class="auth-area">
+<div class="panel"><h2>Вход</h2><form id="loginForm"><label>Email</label><input id="loginEmail" type="email" autocomplete="email" required><label>Пароль</label><input id="loginPassword" type="password" autocomplete="current-password" required minlength="6"><button class="primary" type="submit">Войти</button></form></div>
+<div class="panel"><h2>Регистрация</h2><form id="signupForm"><label>Имя пользователя</label><input id="signupName" maxlength="24" required placeholder="Твой ник"><label>Email</label><input id="signupEmail" type="email" autocomplete="email" required><label>Пароль (от 6 символов)</label><input id="signupPassword" type="password" autocomplete="new-password" minlength="6" required><button class="primary" type="submit">Создать аккаунт</button></form></div>
+</div>
+<div id="message" class="notice hidden" role="status"></div>
+<div id="accountArea" class="panel hidden"><div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><div><div class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</div><h2 id="welcome" style="margin:8px 0 0">Привет!</h2></div><button id="logoutBtn">Выйти</button></div>
+<div class="profile-grid"><div class="stat"><span class="muted small">Баланс</span><b id="balance">— ₽</b></div><div class="stat"><span class="muted small">Роль</span><b id="role" style="font-size:16px">—</b></div><div class="stat"><span class="muted small">Статус</span><b id="status" style="font-size:16px">—</b></div></div><div class="muted small" id="emailLine"></div>
+<div id="adminPanel" class="hidden" style="margin-top:25px;border-top:1px solid var(--line);padding-top:22px"><h2>DEV / ADMIN панель</h2><p class="muted small">Действия ниже выполняются серверными RPC-функциями Supabase. Доступ определяется ролью в базе данных.</p><div class="notice">Для изменения баланса укажи UUID пользователя, сумму (положительную или отрицательную) и причину.</div>
+<label>UUID пользователя</label><input id="targetId" placeholder="UUID из профиля Supabase">
+<label>Изменение баланса (RUB)</label><input id="amount" type="number" step="0.01" placeholder="Например: 100 или -50">
+<label>Причина</label><input id="reason" maxlength="200" placeholder="Причина операции">
+<button id="adjustBtn" class="primary">Изменить баланс</button>
+<div style="height:16px"></div><label>UUID пользователя для смены роли / блокировки</label><input id="manageId" placeholder="UUID пользователя">
+<label>Новая роль</label><select id="newRole"><option value="user">user</option><option value="media_tester">media_tester</option><option value="moderator">moderator</option><option value="admin">admin</option><option value="dev">dev</option></select>
+<div class="actions" style="justify-content:flex-start"><button id="roleBtn">Сменить роль</button><button id="blockBtn">Заблокировать</button><button id="unblockBtn">Разблокировать</button></div>
+</div></div>
+</section>
+</main><footer>© 2026 XYRO. Неофициальные игровые инструменты сообщества. Все права защищены.</footer>
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+// Публичные настройки проекта. Никогда не вставляй сюда service_role или secret key.
+const SUPABASE_URL = 'https://onvrzugnaudomzbkylcf.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_0Rvn9lSsG95oVVWXkFKNFg_SuXJji2P';
+const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+const $ = id => document.getElementById(id);
+function showMessage(text, error=false){$('message').textContent=text;$('message').classList.remove('hidden');$('message').style.borderColor=error?'#7b343e':'#39304b';}
+function friendlyError(error){return error?.message || 'Не удалось выполнить действие. Проверь подключение и настройки Supabase.';}
+async function loadAccount(){
+ const {data:{user},error}=await supabase.auth.getUser();
+ if(error) throw error;
+ if(!user){$('authArea').classList.remove('hidden');$('accountArea').classList.add('hidden');$('navAccount').textContent='Аккаунт';return;}
+ const [{data:profile,error:pe},{data:wallet,error:we}]=await Promise.all([
+  supabase.from('profiles').select('id,username,role,is_blocked').eq('id',user.id).single(),
+  supabase.from('wallets').select('balance,currency').eq('user_id',user.id).single()
+ ]);
+ if(pe) throw pe;if(we) throw we;
+ $('authArea').classList.add('hidden');$('accountArea').classList.remove('hidden');
+ $('welcome').textContent='Привет, '+(profile.username||user.email||'пользователь')+'!';
+ $('balance').textContent=Number(wallet.balance||0).toLocaleString('ru-RU',{maximumFractionDigits:2})+' '+(wallet.currency||'RUB');
+ $('role').textContent=profile.role||'user';$('status').textContent=profile.is_blocked?'Заблокирован':'Активен';
+ $('status').style.color=profile.is_blocked?'#f08b94':'#65d6a2';$('emailLine').textContent=user.email||'';
+ $('adminPanel').classList.toggle('hidden',!['admin','dev'].includes(profile.role)||profile.is_blocked);
+ $('navAccount').textContent='Личный кабинет';
+}
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();try{const {error}=await supabase.auth.signInWithPassword({email:$('loginEmail').value.trim(),password:$('loginPassword').value});if(error)throw error;showMessage('Вход выполнен.');await loadAccount();}catch(err){showMessage(friendlyError(err),true);}});
+$('signupForm').addEventListener('submit',async e=>{e.preventDefault();try{const {data,error}=await supabase.auth.signUp({email:$('signupEmail').value.trim(),password:$('signupPassword').value,options:{data:{username:$('signupName').value.trim()}}});if(error)throw error;if(data.session){showMessage('Аккаунт создан.');await loadAccount();}else showMessage('Регистрация отправлена. Проверь почту и подтверди email, затем войди.');}catch(err){showMessage(friendlyError(err),true);}});
+$('logoutBtn').addEventListener('click',async()=>{const {error}=await supabase.auth.signOut();if(error)showMessage(friendlyError(error),true);else{showMessage('Ты вышел из аккаунта.');await loadAccount();}});
+$('adjustBtn').addEventListener('click',async()=>{try{const target_user=$('targetId').value.trim(),amount_change=Number($('amount').value),operation_reason=$('reason').value.trim();if(!target_user||!Number.isFinite(amount_change)||!operation_reason)throw new Error('Заполни UUID, сумму и причину.');const {error}=await supabase.rpc('xyro_adjust_balance',{target_user,amount_change,operation_reason});if(error)throw error;showMessage('Баланс успешно обновлён.');await loadAccount();}catch(err){showMessage(friendlyError(err),true);}});
+$('roleBtn').addEventListener('click',async()=>{try{const target_user=$('manageId').value.trim(),new_role=$('newRole').value;if(!target_user)throw new Error('Укажи UUID пользователя.');const {error}=await supabase.rpc('xyro_set_role',{target_user,new_role});if(error)throw error;showMessage('Роль обновлена.');}catch(err){showMessage(friendlyError(err),true);}});
+async function setBlocked(blocked){try{const target_user=$('manageId').value.trim();if(!target_user)throw new Error('Укажи UUID пользователя.');const {error}=await supabase.rpc('xyro_set_blocked',{target_user,blocked});if(error)throw error;showMessage(blocked?'Пользователь заблокирован.':'Блокировка снята.');}catch(err){showMessage(friendlyError(err),true);}}
+$('blockBtn').addEventListener('click',()=>setBlocked(true));$('unblockBtn').addEventListener('click',()=>setBlocked(false));
+supabase.auth.onAuthStateChange(()=>{loadAccount().catch(err=>showMessage(friendlyError(err),true));});
+loadAccount().catch(err=>showMessage('Не удалось загрузить профиль: '+friendlyError(err),true));
+</script>
+</body></html>
